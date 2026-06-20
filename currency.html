@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Currency Converter</title>
+
+<link rel="stylesheet" href="currency.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>💱 Currency Converter</h1>
+
+    <p class="subtitle">
+        Convert currencies instantly 🌍
+    </p>
+
+    <input
+    type="number"
+    id="amount"
+    placeholder="Enter Amount">
+
+    <select id="from">
+
+        <option value="INR">🇮🇳 INR</option>
+
+        <option value="USD">🇺🇸 USD</option>
+
+        <option value="EUR">🇪🇺 EUR</option>
+
+        <option value="GBP">🇬🇧 GBP</option>
+
+        <option value="JPY">🇯🇵 JPY</option>
+
+    </select>
+
+    <select id="to">
+
+        <option value="USD">🇺🇸 USD</option>
+
+        <option value="INR">🇮🇳 INR</option>
+
+        <option value="EUR">🇪🇺 EUR</option>
+
+        <option value="GBP">🇬🇧 GBP</option>
+
+        <option value="JPY">🇯🇵 JPY</option>
+
+    </select>
+
+    <button onclick="convertCurrency()">
+
+        Convert 💸
+
+    </button>
+
+    <div class="result">
+
+        <h2 id="result">
+
+            Result will appear here
+
+        </h2>
+
+    </div>
+
+    <p class="footer">
+
+        💰 Money Knows No Borders 💰
+
+    </p>
+
+</div>
+
+<script src="currency.js"></script>
+
+</body>
+
+</html>
